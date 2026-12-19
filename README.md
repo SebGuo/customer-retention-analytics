@@ -1,4 +1,4 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A06** &nbsp; / &nbsp; Customer analytics
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A06** &nbsp; / &nbsp; Customer analytics &nbsp; / &nbsp; [Case study](https://sebguo.github.io/cases/a06/) · [Portfolio](https://sebguo.github.io/)
 
 # Customer Retention & Churn Analytics
 
