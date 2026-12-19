@@ -1,4 +1,4 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **UPF / 09** &nbsp; / &nbsp; Customer analytics
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A06** &nbsp; / &nbsp; Customer analytics
 
 # Customer Retention & Churn Analytics
 
