@@ -1,0 +1,4 @@
+model,train_n,test_n,features,auc,accuracy,avg_precision,brier,convergence_warning
+Lab logistic,5634,1409,30,0.84177840,0.80695529,0.63237188,0.13820699,0
+Lab neural net,5634,1409,30,0.83495311,0.78353442,0.62121186,0.14218637,1
+Service logistic,5634,1409,26,0.84119197,0.79701916,0.63334359,0.13843964,0
