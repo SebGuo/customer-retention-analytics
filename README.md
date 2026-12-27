@@ -79,3 +79,10 @@ python -m unittest -v
 ---
 
 Personal portfolio by Sebastian Guo · MSc in Management, Business Analytics · UPF Barcelona School of Management. The school mark identifies the academic context. This is an independent presentation of the work.
+
+
+### Try the analysis
+
+[Watch a 30-second example](https://sebguo.github.io/agent-skills/media/growth-autopsy-pro.mp4) · [Separate audience mix from conversion changes on Agensi](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/growth-autopsy-pro&utm_source=gh_a06_en_growth1)
+
+I sell these tools and may earn a commission on qualifying purchases through my Agensi links.
